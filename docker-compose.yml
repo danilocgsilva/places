@@ -6,3 +6,5 @@ services:
     volumes:
       - './app:/app'
     working_dir: /app
+    ports:
+      - 5344:8080
