@@ -1,0 +1,7 @@
+services:
+  places_env:
+    build:
+      context: .
+    container_name: places_env
+    volumes:
+      - './app:/app'
